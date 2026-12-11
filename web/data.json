@@ -2,7 +2,7 @@
   "meta": {
     "title": "Japan Financial Conditions Tracker",
     "framework": "Bank of Japan Review 2026-E-4 (two-stage assessment of financial conditions)",
-    "generated_utc": "2026-12-10T09:21:38+00:00",
+    "generated_utc": "2026-12-11T10:50:44+00:00",
     "data_mode": "LIVE (official sources) + SEED fallback for un-fetched series",
     "latest_date": "2026-12-31",
     "source_note": "Seed values are illustrative approximations anchored to recent observations; run etl/fetch.py for authoritative data from BoJ/MoF/e-Stat/FRED.",
@@ -18,17 +18,17 @@
   "headline": {
     "latest_date": "2026-12-31",
     "policy_rate": 1.228,
-    "fci_score": 0.4682,
+    "fci_score": 0.468,
     "fci_label": "Mildly accommodative",
     "stage1_score": 0.4579,
-    "stage2_score": 0.4682,
+    "stage2_score": 0.468,
     "real_policy_rate": -1.372,
     "rate_gap": -1.016,
     "natural_rate_low": -0.935,
     "natural_rate_mid": -0.356,
     "natural_rate_high": 0.53,
     "core_cpi_yoy": 2.2302,
-    "jgb_10y": 2.755,
+    "jgb_10y": 2.7457,
     "fci_direction": {
       "label": "Stable",
       "delta": -0.053,
@@ -111,11 +111,11 @@
     {
       "key": "asset_prices",
       "label": "Asset prices",
-      "score": 2.7197,
+      "score": 2.7188,
       "label_text": "Accommodative",
       "direction": {
         "label": "Stable",
-        "delta": -0.068,
+        "delta": -0.069,
         "lag_date": "2026-06-30"
       },
       "members": [
@@ -151,7 +151,7 @@
       }
     },
     "stage2": {
-      "score": 0.4682,
+      "score": 0.468,
       "label_text": "Mildly accommodative",
       "direction": {
         "label": "Tightening",
@@ -2187,7 +2187,7 @@
       "source_url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/",
       "notes": "MoF reference interest rates (daily) aggregated to monthly.",
       "latest_date": "2026-12-31",
-      "latest_value": 1.6979,
+      "latest_value": 1.6978,
       "latest_source": "MOF",
       "score": null,
       "accommodation": null,
@@ -4603,7 +4603,7 @@
         ],
         [
           "2026-12-31",
-          1.6979
+          1.6978
         ]
       ]
     },
@@ -4620,7 +4620,7 @@
       "source_url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/",
       "notes": "MoF reference interest rates.",
       "latest_date": "2026-12-31",
-      "latest_value": 1.8417,
+      "latest_value": 1.8394,
       "latest_source": "MOF",
       "score": null,
       "accommodation": null,
@@ -7084,7 +7084,7 @@
         ],
         [
           "2026-12-31",
-          1.8417
+          1.8394
         ]
       ]
     },
@@ -7101,7 +7101,7 @@
       "source_url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/",
       "notes": "MoF reference interest rates.",
       "latest_date": "2026-12-31",
-      "latest_value": 2.146,
+      "latest_value": 2.1385,
       "latest_source": "MOF",
       "score": null,
       "accommodation": null,
@@ -9621,7 +9621,7 @@
         ],
         [
           "2026-12-31",
-          2.146
+          2.1385
         ]
       ]
     },
@@ -9638,7 +9638,7 @@
       "source_url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/",
       "notes": "Benchmark long-term rate.",
       "latest_date": "2026-12-31",
-      "latest_value": 2.755,
+      "latest_value": 2.7457,
       "latest_source": "MOF",
       "score": null,
       "accommodation": null,
@@ -11590,7 +11590,7 @@
         ],
         [
           "2026-12-31",
-          2.755
+          2.7457
         ]
       ]
     },
@@ -11607,7 +11607,7 @@
       "source_url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/",
       "notes": "Super-long maturity.",
       "latest_date": "2026-12-31",
-      "latest_value": 3.992,
+      "latest_value": 3.9864,
       "latest_source": "MOF",
       "score": null,
       "accommodation": null,
@@ -12927,7 +12927,7 @@
         ],
         [
           "2026-12-31",
-          3.992
+          3.9864
         ]
       ]
     },
@@ -14063,9 +14063,9 @@
       "source_url": "",
       "notes": "Nominal 1y minus 1y expected inflation. 2005+ reference (ex-ante).",
       "latest_date": "2026-12-31",
-      "latest_value": -0.9021,
+      "latest_value": -0.9022,
       "latest_source": "COMPUTED",
-      "score": 0.0295,
+      "score": 0.0297,
       "accommodation": "Broadly neutral",
       "direction": {
         "label": "Tightening",
@@ -15127,7 +15127,7 @@
         ],
         [
           "2026-12-31",
-          -0.9021
+          -0.9022
         ]
       ]
     },
@@ -15144,13 +15144,13 @@
       "source_url": "",
       "notes": "Medium real rate (3y interpolated). 2005+ reference (ex-ante).",
       "latest_date": "2026-12-31",
-      "latest_value": -0.6569,
+      "latest_value": -0.6609,
       "latest_source": "COMPUTED",
-      "score": -0.1873,
+      "score": -0.1823,
       "accommodation": "Mildly restrictive",
       "direction": {
         "label": "Tightening",
-        "delta": -0.445,
+        "delta": -0.44,
         "lag_date": "2026-06-30"
       },
       "observations": [
@@ -16208,7 +16208,7 @@
         ],
         [
           "2026-12-31",
-          -0.6569
+          -0.6609
         ]
       ]
     },
@@ -16225,13 +16225,13 @@
       "source_url": "",
       "notes": "Long real rate. 2005+ reference (ex-ante).",
       "latest_date": "2026-12-31",
-      "latest_value": 0.255,
+      "latest_value": 0.2457,
       "latest_source": "COMPUTED",
-      "score": -0.5322,
+      "score": -0.5233,
       "accommodation": "Restrictive",
       "direction": {
         "label": "Tightening",
-        "delta": -0.18,
+        "delta": -0.171,
         "lag_date": "2026-06-30"
       },
       "observations": [
@@ -17289,7 +17289,7 @@
         ],
         [
           "2026-12-31",
-          0.255
+          0.2457
         ]
       ]
     },
@@ -32922,13 +32922,13 @@
       "source_url": "https://www.jpx.co.jp/english/",
       "notes": "Headline equity index.",
       "latest_date": "2026-12-31",
-      "latest_value": 60219.1271,
+      "latest_value": 60168.4912,
       "latest_source": "FRED",
-      "score": 3.0778,
+      "score": 3.0739,
       "accommodation": "Accommodative",
       "direction": {
         "label": "Tightening",
-        "delta": -0.648,
+        "delta": -0.652,
         "lag_date": "2026-06-30"
       },
       "observations": [
@@ -34034,7 +34034,7 @@
         ],
         [
           "2026-12-31",
-          60219.1271
+          60168.4912
         ]
       ]
     },
@@ -42527,7 +42527,7 @@
       ],
       [
         "2011-02-28",
-        -0.8178
+        -0.8179
       ],
       [
         "2011-03-31",
@@ -42567,7 +42567,7 @@
       ],
       [
         "2011-12-31",
-        -0.5838
+        -0.5839
       ],
       [
         "2012-01-31",
@@ -43239,7 +43239,7 @@
       ],
       [
         "2025-12-31",
-        0.4501
+        0.4502
       ],
       [
         "2026-01-31",
@@ -43259,7 +43259,7 @@
       ],
       [
         "2026-05-31",
-        0.4846
+        0.4847
       ],
       [
         "2026-06-30",
@@ -43275,7 +43275,7 @@
       ],
       [
         "2026-09-30",
-        0.4416
+        0.4417
       ],
       [
         "2026-10-31",
@@ -43283,11 +43283,11 @@
       ],
       [
         "2026-11-30",
-        0.4652
+        0.4653
       ],
       [
         "2026-12-31",
-        0.4682
+        0.468
       ]
     ],
     "rate_gap": [
@@ -45397,7 +45397,7 @@
       ],
       [
         "2005-02-28",
-        -0.725
+        -0.7251
       ],
       [
         "2005-03-31",
@@ -45765,7 +45765,7 @@
       ],
       [
         "2012-10-31",
-        -0.5877
+        -0.5878
       ],
       [
         "2012-11-30",
@@ -46041,7 +46041,7 @@
       ],
       [
         "2018-07-31",
-        0.7517
+        0.7518
       ],
       [
         "2018-08-31",
@@ -46205,7 +46205,7 @@
       ],
       [
         "2021-12-31",
-        0.2625
+        0.2626
       ],
       [
         "2022-01-31",
@@ -46217,7 +46217,7 @@
       ],
       [
         "2022-03-31",
-        0.2862
+        0.2863
       ],
       [
         "2022-04-30",
@@ -46337,7 +46337,7 @@
       ],
       [
         "2024-09-30",
-        0.5848
+        0.5849
       ],
       [
         "2024-10-31",
@@ -46353,7 +46353,7 @@
       ],
       [
         "2025-01-31",
-        0.6196
+        0.6197
       ],
       [
         "2025-02-28",
@@ -46377,7 +46377,7 @@
       ],
       [
         "2025-07-31",
-        0.4886
+        0.4887
       ],
       [
         "2025-08-31",
@@ -46441,11 +46441,11 @@
       ],
       [
         "2026-11-30",
-        0.4652
+        0.4653
       ],
       [
         "2026-12-31",
-        0.4682
+        0.468
       ]
     ],
     "axis::real_rate": [
@@ -51029,7 +51029,7 @@
       ],
       [
         "2005-06-30",
-        -0.5052
+        -0.5053
       ],
       [
         "2005-07-31",
@@ -51213,7 +51213,7 @@
       ],
       [
         "2009-04-30",
-        -0.9781
+        -0.9782
       ],
       [
         "2009-05-31",
@@ -51269,7 +51269,7 @@
       ],
       [
         "2010-06-30",
-        -1.0755
+        -1.0756
       ],
       [
         "2010-07-31",
@@ -51313,11 +51313,11 @@
       ],
       [
         "2011-05-31",
-        -1.2269
+        -1.227
       ],
       [
         "2011-06-30",
-        -1.2337
+        -1.2338
       ],
       [
         "2011-07-31",
@@ -51669,7 +51669,7 @@
       ],
       [
         "2018-10-31",
-        0.0479
+        0.048
       ],
       [
         "2018-11-30",
@@ -51841,7 +51841,7 @@
       ],
       [
         "2022-05-31",
-        0.5764
+        0.5765
       ],
       [
         "2022-06-30",
@@ -51857,11 +51857,11 @@
       ],
       [
         "2022-09-30",
-        0.8446
+        0.8447
       ],
       [
         "2022-10-31",
-        0.8929
+        0.893
       ],
       [
         "2022-11-30",
@@ -51913,15 +51913,15 @@
       ],
       [
         "2023-11-30",
-        1.2118
+        1.2119
       ],
       [
         "2023-12-31",
-        1.1363
+        1.1364
       ],
       [
         "2024-01-31",
-        1.2446
+        1.2447
       ],
       [
         "2024-02-29",
@@ -51949,7 +51949,7 @@
       ],
       [
         "2024-08-31",
-        1.4393
+        1.4394
       ],
       [
         "2024-09-30",
@@ -51961,11 +51961,11 @@
       ],
       [
         "2024-11-30",
-        1.6368
+        1.6369
       ],
       [
         "2024-12-31",
-        1.6723
+        1.6724
       ],
       [
         "2025-01-31",
@@ -51977,7 +51977,7 @@
       ],
       [
         "2025-03-31",
-        1.6227
+        1.6228
       ],
       [
         "2025-04-30",
@@ -52025,11 +52025,11 @@
       ],
       [
         "2026-03-31",
-        2.3488
+        2.3489
       ],
       [
         "2026-04-30",
-        2.4657
+        2.4658
       ],
       [
         "2026-05-31",
@@ -52037,7 +52037,7 @@
       ],
       [
         "2026-06-30",
-        2.7873
+        2.7874
       ],
       [
         "2026-07-31",
@@ -52045,7 +52045,7 @@
       ],
       [
         "2026-08-31",
-        2.8285
+        2.8286
       ],
       [
         "2026-09-30",
@@ -52057,11 +52057,11 @@
       ],
       [
         "2026-11-30",
-        2.7079
+        2.708
       ],
       [
         "2026-12-31",
-        2.7197
+        2.7188
       ]
     ],
     "axis::funding_volumes": [
