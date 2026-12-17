@@ -2,7 +2,7 @@
   "meta": {
     "title": "Japan Monetary & Liquidity Conditions Tracker",
     "framework": "Monetary conditions (rates, money & credit, FX, balance sheet) and liquidity conditions (central-bank, funding, market)",
-    "generated_utc": "2026-12-16T09:28:39+00:00",
+    "generated_utc": "2026-12-17T01:45:06+00:00",
     "data_mode": "LIVE (official sources) + SEED fallback for un-fetched series",
     "latest_date": "2026-12-31",
     "score_window": "Each indicator is z-scored over its longest available history (polarity-signed so + = easier / more liquid); axes are weighted means of members; MCI / LCI are equal-weight means of their axes; the combined MLCI averages the two.",
@@ -172,7 +172,7 @@
       "label": "Market liquidity",
       "stage": "ml_liquidity",
       "desc": "JGB market functioning, bid-ask, free float, realized yield volatility, super-long slope, equity volatility.",
-      "score": 0.2161,
+      "score": 0.2162,
       "label_text": "Mildly accommodative",
       "direction": {
         "label": "Stable",
@@ -6231,9 +6231,9 @@
       "source_url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/",
       "notes": "Computed from MoF yields. Higher volatility = impaired market liquidity / term-premium stress (IMF GFSR Apr-2026; June-2025 taper slowdown trigger).",
       "latest_date": "2026-12-31",
-      "latest_value": 15.0243,
+      "latest_value": 15.0207,
       "latest_source": "COMPUTED",
-      "score": -0.2088,
+      "score": -0.2085,
       "accommodation": "Mildly restrictive",
       "direction": {
         "label": "Tightening",
@@ -8136,7 +8136,7 @@
         ],
         [
           "2026-12-31",
-          15.0243
+          15.0207
         ]
       ],
       "ml_weight": 0.75
@@ -27263,7 +27263,7 @@
       "source_url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/",
       "notes": "Benchmark long-term rate.",
       "latest_date": "2026-12-31",
-      "latest_value": 2.7058,
+      "latest_value": 2.6982,
       "latest_source": "MOF",
       "score": null,
       "accommodation": null,
@@ -29216,7 +29216,7 @@
         ],
         [
           "2026-12-31",
-          2.7058
+          2.6982
         ]
       ]
     }
@@ -32059,7 +32059,7 @@
       ],
       [
         "1994-03-31",
-        -1.2468
+        -1.2469
       ],
       [
         "1994-04-30",
@@ -32431,7 +32431,7 @@
       ],
       [
         "2001-12-31",
-        -0.2721
+        -0.2722
       ],
       [
         "2002-01-31",
@@ -33587,7 +33587,7 @@
       ],
       [
         "2026-01-31",
-        -0.2615
+        -0.2616
       ],
       [
         "2026-02-28",
@@ -38369,7 +38369,7 @@
       ],
       [
         "1994-03-31",
-        -1.2468
+        -1.2469
       ],
       [
         "1994-04-30",
@@ -38741,7 +38741,7 @@
       ],
       [
         "2001-12-31",
-        -0.2721
+        -0.2722
       ],
       [
         "2002-01-31",
@@ -39897,7 +39897,7 @@
       ],
       [
         "2026-01-31",
-        -0.2615
+        -0.2616
       ],
       [
         "2026-02-28",
@@ -48119,7 +48119,7 @@
       ],
       [
         "1994-03-31",
-        -1.2468
+        -1.2469
       ],
       [
         "1994-04-30",
@@ -48491,7 +48491,7 @@
       ],
       [
         "2001-12-31",
-        -0.2721
+        -0.2722
       ],
       [
         "2002-01-31",
@@ -49691,7 +49691,7 @@
       ],
       [
         "2026-12-31",
-        0.2161
+        0.2162
       ]
     ]
   }
