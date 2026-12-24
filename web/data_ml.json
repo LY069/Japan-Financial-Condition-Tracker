@@ -2,7 +2,7 @@
   "meta": {
     "title": "Japan Monetary & Liquidity Conditions Tracker",
     "framework": "Monetary conditions (rates, money & credit, FX, balance sheet) and liquidity conditions (central-bank, funding, market)",
-    "generated_utc": "2026-12-23T01:12:17+00:00",
+    "generated_utc": "2026-12-24T01:18:37+00:00",
     "data_mode": "LIVE (official sources) + SEED fallback for un-fetched series",
     "latest_date": "2026-12-31",
     "score_window": "Each indicator is z-scored over its longest available history (polarity-signed so + = easier / more liquid); axes are weighted means of members; MCI / LCI are equal-weight means of their axes; the combined MLCI averages the two.",
@@ -30,7 +30,7 @@
       "delta": 0.071,
       "lag_date": "2026-06-30"
     },
-    "lci_score": -0.2244,
+    "lci_score": -0.2243,
     "lci_label": "Mildly restrictive",
     "lci_direction": {
       "label": "Stable",
@@ -172,7 +172,7 @@
       "label": "Market liquidity",
       "stage": "ml_liquidity",
       "desc": "JGB market functioning, bid-ask, free float, realized yield volatility, super-long slope, equity volatility.",
-      "score": 0.2186,
+      "score": 0.2188,
       "label_text": "Mildly accommodative",
       "direction": {
         "label": "Stable",
@@ -208,7 +208,7 @@
     },
     "ml_liquidity": {
       "label": "Liquidity conditions",
-      "score": -0.2244,
+      "score": -0.2243,
       "label_text": "Mildly restrictive",
       "direction": {
         "label": "Stable",
@@ -4893,13 +4893,13 @@
       "source_url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/",
       "notes": "Super-long term premium / fiscal-risk gauge from MoF yields. Steeper = more term-premium stress in the super-long zone (polarity -1).",
       "latest_date": "2026-12-31",
-      "latest_value": 1.2483,
+      "latest_value": 1.2478,
       "latest_source": "COMPUTED",
-      "score": -1.6108,
+      "score": -1.6087,
       "accommodation": "Restrictive",
       "direction": {
         "label": "Tightening",
-        "delta": -0.524,
+        "delta": -0.522,
         "lag_date": "2026-06-30"
       },
       "history_start": "1999-09-30",
@@ -6214,7 +6214,7 @@
         ],
         [
           "2026-12-31",
-          1.2483
+          1.2478
         ]
       ],
       "ml_weight": 0.5
@@ -6231,9 +6231,9 @@
       "source_url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/",
       "notes": "Computed from MoF yields. Higher volatility = impaired market liquidity / term-premium stress (IMF GFSR Apr-2026; June-2025 taper slowdown trigger).",
       "latest_date": "2026-12-31",
-      "latest_value": 15.025,
+      "latest_value": 15.0283,
       "latest_source": "COMPUTED",
-      "score": -0.2089,
+      "score": -0.2093,
       "accommodation": "Mildly restrictive",
       "direction": {
         "label": "Tightening",
@@ -8136,7 +8136,7 @@
         ],
         [
           "2026-12-31",
-          15.025
+          15.0283
         ]
       ],
       "ml_weight": 0.75
@@ -27279,7 +27279,7 @@
       "source_url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/",
       "notes": "Benchmark long-term rate.",
       "latest_date": "2026-12-31",
-      "latest_value": 2.7069,
+      "latest_value": 2.7108,
       "latest_source": "MOF",
       "score": null,
       "accommodation": null,
@@ -29232,7 +29232,7 @@
         ],
         [
           "2026-12-31",
-          2.7069
+          2.7108
         ]
       ]
     }
@@ -31771,7 +31771,7 @@
       ],
       [
         "1987-11-30",
-        -3.9378
+        -3.9377
       ],
       [
         "1987-12-31",
@@ -32547,7 +32547,7 @@
       ],
       [
         "2004-01-31",
-        0.0248
+        0.0249
       ],
       [
         "2004-02-29",
@@ -32579,7 +32579,7 @@
       ],
       [
         "2004-09-30",
-        -0.3648
+        -0.3649
       ],
       [
         "2004-10-31",
@@ -33647,7 +33647,7 @@
       ],
       [
         "2026-12-31",
-        -0.2244
+        -0.2243
       ]
     ],
     "mlci": [
@@ -33669,7 +33669,7 @@
       ],
       [
         "1987-11-30",
-        -2.5578
+        -2.5577
       ],
       [
         "1987-12-31",
@@ -34317,7 +34317,7 @@
       ],
       [
         "2001-05-31",
-        -0.1738
+        -0.1739
       ],
       [
         "2001-06-30",
@@ -38081,7 +38081,7 @@
       ],
       [
         "1987-11-30",
-        -3.9378
+        -3.9377
       ],
       [
         "1987-12-31",
@@ -38857,7 +38857,7 @@
       ],
       [
         "2004-01-31",
-        0.0248
+        0.0249
       ],
       [
         "2004-02-29",
@@ -38889,7 +38889,7 @@
       ],
       [
         "2004-09-30",
-        -0.3648
+        -0.3649
       ],
       [
         "2004-10-31",
@@ -39957,7 +39957,7 @@
       ],
       [
         "2026-12-31",
-        -0.2244
+        -0.2243
       ]
     ],
     "axis::mon_rates": [
@@ -47831,7 +47831,7 @@
       ],
       [
         "1987-11-30",
-        -3.9378
+        -3.9377
       ],
       [
         "1987-12-31",
@@ -48607,7 +48607,7 @@
       ],
       [
         "2004-01-31",
-        0.0248
+        0.0249
       ],
       [
         "2004-02-29",
@@ -48639,7 +48639,7 @@
       ],
       [
         "2004-09-30",
-        -0.3648
+        -0.3649
       ],
       [
         "2004-10-31",
@@ -48967,7 +48967,7 @@
       ],
       [
         "2011-07-31",
-        0.1877
+        0.1876
       ],
       [
         "2011-08-31",
@@ -49051,7 +49051,7 @@
       ],
       [
         "2013-04-30",
-        0.4919
+        0.4918
       ],
       [
         "2013-05-31",
@@ -49415,7 +49415,7 @@
       ],
       [
         "2020-11-30",
-        -0.1609
+        -0.1608
       ],
       [
         "2020-12-31",
@@ -49527,7 +49527,7 @@
       ],
       [
         "2023-03-31",
-        -1.1697
+        -1.1698
       ],
       [
         "2023-04-30",
@@ -49623,7 +49623,7 @@
       ],
       [
         "2025-03-31",
-        0.0578
+        0.0577
       ],
       [
         "2025-04-30",
@@ -49707,7 +49707,7 @@
       ],
       [
         "2026-12-31",
-        0.2186
+        0.2188
       ]
     ]
   }
