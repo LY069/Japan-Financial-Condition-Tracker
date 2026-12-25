@@ -2,7 +2,7 @@
   "meta": {
     "title": "Japan Monetary & Liquidity Conditions Tracker",
     "framework": "Monetary conditions (rates, money & credit, FX, balance sheet) and liquidity conditions (central-bank, funding, market)",
-    "generated_utc": "2026-12-24T01:18:37+00:00",
+    "generated_utc": "2026-12-25T01:12:26+00:00",
     "data_mode": "LIVE (official sources) + SEED fallback for un-fetched series",
     "latest_date": "2026-12-31",
     "score_window": "Each indicator is z-scored over its longest available history (polarity-signed so + = easier / more liquid); axes are weighted means of members; MCI / LCI are equal-weight means of their axes; the combined MLCI averages the two.",
@@ -30,7 +30,7 @@
       "delta": 0.071,
       "lag_date": "2026-06-30"
     },
-    "lci_score": -0.2243,
+    "lci_score": -0.2244,
     "lci_label": "Mildly restrictive",
     "lci_direction": {
       "label": "Stable",
@@ -172,7 +172,7 @@
       "label": "Market liquidity",
       "stage": "ml_liquidity",
       "desc": "JGB market functioning, bid-ask, free float, realized yield volatility, super-long slope, equity volatility.",
-      "score": 0.2188,
+      "score": 0.2187,
       "label_text": "Mildly accommodative",
       "direction": {
         "label": "Stable",
@@ -208,7 +208,7 @@
     },
     "ml_liquidity": {
       "label": "Liquidity conditions",
-      "score": -0.2243,
+      "score": -0.2244,
       "label_text": "Mildly restrictive",
       "direction": {
         "label": "Stable",
@@ -4895,7 +4895,7 @@
       "latest_date": "2026-12-31",
       "latest_value": 1.2478,
       "latest_source": "COMPUTED",
-      "score": -1.6087,
+      "score": -1.609,
       "accommodation": "Restrictive",
       "direction": {
         "label": "Tightening",
@@ -6231,13 +6231,13 @@
       "source_url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/",
       "notes": "Computed from MoF yields. Higher volatility = impaired market liquidity / term-premium stress (IMF GFSR Apr-2026; June-2025 taper slowdown trigger).",
       "latest_date": "2026-12-31",
-      "latest_value": 15.0283,
+      "latest_value": 15.0318,
       "latest_source": "COMPUTED",
-      "score": -0.2093,
+      "score": -0.2096,
       "accommodation": "Mildly restrictive",
       "direction": {
         "label": "Tightening",
-        "delta": -0.483,
+        "delta": -0.484,
         "lag_date": "2026-06-30"
       },
       "history_start": "1987-07-31",
@@ -8136,7 +8136,7 @@
         ],
         [
           "2026-12-31",
-          15.0283
+          15.0318
         ]
       ],
       "ml_weight": 0.75
@@ -27279,7 +27279,7 @@
       "source_url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/",
       "notes": "Benchmark long-term rate.",
       "latest_date": "2026-12-31",
-      "latest_value": 2.7108,
+      "latest_value": 2.7143,
       "latest_source": "MOF",
       "score": null,
       "accommodation": null,
@@ -29232,7 +29232,7 @@
         ],
         [
           "2026-12-31",
-          2.7108
+          2.7143
         ]
       ]
     }
@@ -31831,7 +31831,7 @@
       ],
       [
         "1989-02-28",
-        -0.981
+        -0.9809
       ],
       [
         "1989-03-31",
@@ -31927,7 +31927,7 @@
       ],
       [
         "1991-02-28",
-        -2.3857
+        -2.3856
       ],
       [
         "1991-03-31",
@@ -32227,7 +32227,7 @@
       ],
       [
         "1997-05-31",
-        -0.0741
+        -0.074
       ],
       [
         "1997-06-30",
@@ -33647,7 +33647,7 @@
       ],
       [
         "2026-12-31",
-        -0.2243
+        -0.2244
       ]
     ],
     "mlci": [
@@ -38141,7 +38141,7 @@
       ],
       [
         "1989-02-28",
-        -0.981
+        -0.9809
       ],
       [
         "1989-03-31",
@@ -38237,7 +38237,7 @@
       ],
       [
         "1991-02-28",
-        -2.3857
+        -2.3856
       ],
       [
         "1991-03-31",
@@ -38537,7 +38537,7 @@
       ],
       [
         "1997-05-31",
-        -0.0741
+        -0.074
       ],
       [
         "1997-06-30",
@@ -39957,7 +39957,7 @@
       ],
       [
         "2026-12-31",
-        -0.2243
+        -0.2244
       ]
     ],
     "axis::mon_rates": [
@@ -47891,7 +47891,7 @@
       ],
       [
         "1989-02-28",
-        -0.981
+        -0.9809
       ],
       [
         "1989-03-31",
@@ -47987,7 +47987,7 @@
       ],
       [
         "1991-02-28",
-        -2.3857
+        -2.3856
       ],
       [
         "1991-03-31",
@@ -48287,7 +48287,7 @@
       ],
       [
         "1997-05-31",
-        -0.0741
+        -0.074
       ],
       [
         "1997-06-30",
@@ -49051,7 +49051,7 @@
       ],
       [
         "2013-04-30",
-        0.4918
+        0.4919
       ],
       [
         "2013-05-31",
@@ -49707,7 +49707,7 @@
       ],
       [
         "2026-12-31",
-        0.2188
+        0.2187
       ]
     ]
   }
