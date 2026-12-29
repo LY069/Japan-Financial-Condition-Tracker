@@ -2,7 +2,7 @@
   "meta": {
     "title": "Japan Monetary & Liquidity Conditions Tracker",
     "framework": "Monetary conditions (rates, money & credit, FX, balance sheet) and liquidity conditions (central-bank, funding, market)",
-    "generated_utc": "2026-12-26T01:01:36+00:00",
+    "generated_utc": "2026-12-29T03:34:08+00:00",
     "data_mode": "LIVE (official sources) + SEED fallback for un-fetched series",
     "latest_date": "2026-12-31",
     "score_window": "Each indicator is z-scored over its longest available history (polarity-signed so + = easier / more liquid); axes are weighted means of members; MCI / LCI are equal-weight means of their axes; the combined MLCI averages the two.",
@@ -30,14 +30,14 @@
       "delta": 0.071,
       "lag_date": "2026-06-30"
     },
-    "lci_score": -0.2244,
+    "lci_score": -0.2246,
     "lci_label": "Mildly restrictive",
     "lci_direction": {
       "label": "Stable",
-      "delta": -0.024,
+      "delta": -0.025,
       "lag_date": "2026-06-30"
     },
-    "mlci_score": 0.1138,
+    "mlci_score": 0.1137,
     "mlci_label": "Broadly neutral",
     "mlci_direction": {
       "label": "Stable",
@@ -172,11 +172,11 @@
       "label": "Market liquidity",
       "stage": "ml_liquidity",
       "desc": "JGB market functioning, bid-ask, free float, realized yield volatility, super-long slope, equity volatility.",
-      "score": 0.2187,
+      "score": 0.2181,
       "label_text": "Mildly accommodative",
       "direction": {
         "label": "Stable",
-        "delta": -0.046,
+        "delta": -0.047,
         "lag_date": "2026-06-30"
       },
       "members": [
@@ -208,11 +208,11 @@
     },
     "ml_liquidity": {
       "label": "Liquidity conditions",
-      "score": -0.2244,
+      "score": -0.2246,
       "label_text": "Mildly restrictive",
       "direction": {
         "label": "Stable",
-        "delta": -0.024,
+        "delta": -0.025,
         "lag_date": "2026-06-30"
       },
       "axes": [
@@ -4893,13 +4893,13 @@
       "source_url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/",
       "notes": "Super-long term premium / fiscal-risk gauge from MoF yields. Steeper = more term-premium stress in the super-long zone (polarity -1).",
       "latest_date": "2026-12-31",
-      "latest_value": 1.2478,
+      "latest_value": 1.2488,
       "latest_source": "COMPUTED",
-      "score": -1.609,
+      "score": -1.6134,
       "accommodation": "Restrictive",
       "direction": {
         "label": "Tightening",
-        "delta": -0.522,
+        "delta": -0.526,
         "lag_date": "2026-06-30"
       },
       "history_start": "1999-09-30",
@@ -6214,7 +6214,7 @@
         ],
         [
           "2026-12-31",
-          1.2478
+          1.2488
         ]
       ],
       "ml_weight": 0.5
@@ -6231,9 +6231,9 @@
       "source_url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/",
       "notes": "Computed from MoF yields. Higher volatility = impaired market liquidity / term-premium stress (IMF GFSR Apr-2026; June-2025 taper slowdown trigger).",
       "latest_date": "2026-12-31",
-      "latest_value": 15.0318,
+      "latest_value": 15.0349,
       "latest_source": "COMPUTED",
-      "score": -0.2096,
+      "score": -0.21,
       "accommodation": "Mildly restrictive",
       "direction": {
         "label": "Tightening",
@@ -8136,7 +8136,7 @@
         ],
         [
           "2026-12-31",
-          15.0318
+          15.0349
         ]
       ],
       "ml_weight": 0.75
@@ -27279,7 +27279,7 @@
       "source_url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/",
       "notes": "Benchmark long-term rate.",
       "latest_date": "2026-12-31",
-      "latest_value": 2.7143,
+      "latest_value": 2.717,
       "latest_source": "MOF",
       "score": null,
       "accommodation": null,
@@ -29232,7 +29232,7 @@
         ],
         [
           "2026-12-31",
-          2.7143
+          2.717
         ]
       ]
     }
@@ -31799,7 +31799,7 @@
       ],
       [
         "1988-06-30",
-        -3.9342
+        -3.9341
       ],
       [
         "1988-07-31",
@@ -32423,7 +32423,7 @@
       ],
       [
         "2001-06-30",
-        -0.1128
+        -0.1127
       ],
       [
         "2001-07-31",
@@ -32451,7 +32451,7 @@
       ],
       [
         "2002-01-31",
-        -0.2357
+        -0.2356
       ],
       [
         "2002-02-28",
@@ -32551,7 +32551,7 @@
       ],
       [
         "2004-02-29",
-        -0.2159
+        -0.2158
       ],
       [
         "2004-03-31",
@@ -32579,11 +32579,11 @@
       ],
       [
         "2004-09-30",
-        -0.3649
+        -0.3648
       ],
       [
         "2004-10-31",
-        -0.2997
+        -0.2996
       ],
       [
         "2004-11-30",
@@ -32935,7 +32935,7 @@
       ],
       [
         "2012-02-29",
-        0.2623
+        0.2624
       ],
       [
         "2012-03-31",
@@ -33135,7 +33135,7 @@
       ],
       [
         "2016-04-30",
-        0.6297
+        0.6296
       ],
       [
         "2016-05-31",
@@ -33611,7 +33611,7 @@
       ],
       [
         "2026-03-31",
-        -0.2739
+        -0.2738
       ],
       [
         "2026-04-30",
@@ -33647,7 +33647,7 @@
       ],
       [
         "2026-12-31",
-        -0.2244
+        -0.2246
       ]
     ],
     "mlci": [
@@ -34317,7 +34317,7 @@
       ],
       [
         "2001-05-31",
-        -0.1739
+        -0.1738
       ],
       [
         "2001-06-30",
@@ -34353,7 +34353,7 @@
       ],
       [
         "2002-02-28",
-        -0.1627
+        -0.1626
       ],
       [
         "2002-03-31",
@@ -35545,7 +35545,7 @@
       ],
       [
         "2026-12-31",
-        0.1138
+        0.1137
       ]
     ],
     "ml_monetary": [
@@ -38109,7 +38109,7 @@
       ],
       [
         "1988-06-30",
-        -3.9342
+        -3.9341
       ],
       [
         "1988-07-31",
@@ -38733,7 +38733,7 @@
       ],
       [
         "2001-06-30",
-        -0.1128
+        -0.1127
       ],
       [
         "2001-07-31",
@@ -38761,7 +38761,7 @@
       ],
       [
         "2002-01-31",
-        -0.2357
+        -0.2356
       ],
       [
         "2002-02-28",
@@ -38861,7 +38861,7 @@
       ],
       [
         "2004-02-29",
-        -0.2159
+        -0.2158
       ],
       [
         "2004-03-31",
@@ -38889,11 +38889,11 @@
       ],
       [
         "2004-09-30",
-        -0.3649
+        -0.3648
       ],
       [
         "2004-10-31",
-        -0.2997
+        -0.2996
       ],
       [
         "2004-11-30",
@@ -39245,7 +39245,7 @@
       ],
       [
         "2012-02-29",
-        0.2623
+        0.2624
       ],
       [
         "2012-03-31",
@@ -39445,7 +39445,7 @@
       ],
       [
         "2016-04-30",
-        0.6297
+        0.6296
       ],
       [
         "2016-05-31",
@@ -39921,7 +39921,7 @@
       ],
       [
         "2026-03-31",
-        -0.2739
+        -0.2738
       ],
       [
         "2026-04-30",
@@ -39957,7 +39957,7 @@
       ],
       [
         "2026-12-31",
-        -0.2244
+        -0.2246
       ]
     ],
     "axis::mon_rates": [
@@ -47859,7 +47859,7 @@
       ],
       [
         "1988-06-30",
-        -3.9342
+        -3.9341
       ],
       [
         "1988-07-31",
@@ -48483,7 +48483,7 @@
       ],
       [
         "2001-06-30",
-        -0.1128
+        -0.1127
       ],
       [
         "2001-07-31",
@@ -48511,7 +48511,7 @@
       ],
       [
         "2002-01-31",
-        -0.2357
+        -0.2356
       ],
       [
         "2002-02-28",
@@ -48611,7 +48611,7 @@
       ],
       [
         "2004-02-29",
-        -0.2159
+        -0.2158
       ],
       [
         "2004-03-31",
@@ -48639,11 +48639,11 @@
       ],
       [
         "2004-09-30",
-        -0.3649
+        -0.3648
       ],
       [
         "2004-10-31",
-        -0.2997
+        -0.2996
       ],
       [
         "2004-11-30",
@@ -48687,7 +48687,7 @@
       ],
       [
         "2005-09-30",
-        0.7819
+        0.782
       ],
       [
         "2005-10-31",
@@ -48867,7 +48867,7 @@
       ],
       [
         "2009-06-30",
-        0.6249
+        0.625
       ],
       [
         "2009-07-31",
@@ -48891,7 +48891,7 @@
       ],
       [
         "2009-12-31",
-        0.5105
+        0.5106
       ],
       [
         "2010-01-31",
@@ -48939,7 +48939,7 @@
       ],
       [
         "2010-12-31",
-        0.1852
+        0.1853
       ],
       [
         "2011-01-31",
@@ -48967,7 +48967,7 @@
       ],
       [
         "2011-07-31",
-        0.1876
+        0.1877
       ],
       [
         "2011-08-31",
@@ -48987,7 +48987,7 @@
       ],
       [
         "2011-12-31",
-        0.3526
+        0.3527
       ],
       [
         "2012-01-31",
@@ -49415,7 +49415,7 @@
       ],
       [
         "2020-11-30",
-        -0.1608
+        -0.1609
       ],
       [
         "2020-12-31",
@@ -49527,7 +49527,7 @@
       ],
       [
         "2023-03-31",
-        -1.1698
+        -1.1697
       ],
       [
         "2023-04-30",
@@ -49623,7 +49623,7 @@
       ],
       [
         "2025-03-31",
-        0.0577
+        0.0578
       ],
       [
         "2025-04-30",
@@ -49707,7 +49707,7 @@
       ],
       [
         "2026-12-31",
-        0.2187
+        0.2181
       ]
     ]
   }
